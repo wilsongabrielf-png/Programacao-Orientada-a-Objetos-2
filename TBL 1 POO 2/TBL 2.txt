@@ -1,0 +1,82 @@
+TBL 2
+
+CASCATA
+
+1. Problema: Cliente precisa registrar pedidos de clientes de forma organizada, informando quem está realizando o pedido, quais produtos foram solicitados, o valor total e a maneira de pagamento
+. Objetivo: desenvolver um sistema simples capaz de registrar um pedido e calcular seu valor total, armazenando os dados necessários sobre os clientes, produtos e pagamentos. 
+
+2. A ● O sistema que permite informar o nome do cliente;
+ B ● O sistema que permite adicionar produtos ao pedido;
+ C ● O sistema que deve permitir informar a quantidade e preço dos produtos;
+ D ● O sistema deve calcular o valor total;
+ E ● O sistema que deve permitir informar a forma de pagamento.
+
+Regras: Um pedido deve possuir um cliente.
+Um produto deve possuir nome, preço e quantidade.
+O valor de cada item será preço e quantidade.
+O valor total será a soma dos valores dos itens.
+A forma de pagamento deve ser informada.
+
+3. CLIENTE
+-Nome
+
+PRODUTO 
+-Nome 
+-Preço 
+-Quantidade
+
+PEDIDO 
+-Cliente 
+-Lista de produtos 
+-Forma de pagamento 
+-CalcularTotal
+
+
+Início -> Informar cliente -> Adicionar produtos -> Informar quantidade e preço -> Calcular total -> Informar forma de pagamento -> Exibir pedido -> Fim
+
+
+5.Cliente João adiciona 2 teclados de R$ 100  -  Total de R$ 200  -  R$ 200
+Cliente Maria adiciona 1 mouse de R$ 50 e 1 teclado de R$ 100  -  Total de R$ 150  -  R$ 150
+
+
+Alteração de requisito — Cascata
+
+"O sistema também deverá permitir aplicar descontos aos pedidos"
+
+É necessário analisar e documentar a nova necessidade. É necessário modificar a estrutura e definir como o desconto funcionará. É necessário alterar o código. É necessário criar novos testes para verificar o desconto e garantir que a alteração não prejudicou o restante.
+
+Cascata não prevê revisão de fases e que mudanças posteriores podem gerar retrabalho. Portanto, o novo requisito precisaria ser analisado, incorporado ao projeto, programado e testado.
+
+
+
+
+
+INCREMENTAL 1
+
+Produto
+- Nome
+- Preço
+
+Carrinho
+- Lista de produtos
+- AdicionarProduto
+- ExibirCarrinho
+
+INCREMENTAL 2
+
+. Carrinho -> adicionar produto -> visualizar produtos -> remover produto -> calcular total -> escolher pagamento
+
+Respostas
+1. No primeiro incremento já existiam as funcões básicas do carrinho de compras: definição dos produtos, adição de produtos ao carrinho e visualização dos produtos adicionados. Ao final dessa etapa, o sistema já funcionava, porém ainda não possuía todas as funcões previstas. 
+
+2. No segundo incremento foram acrescentadas as funcões de cálculo do valor total do carrinho, remoção de produtos e escolha da forma de pagamento. Dessa forma o sistema passou a possuir as primeiras funcões que o projeto solicitava.
+
+3. A primeira versão precisou ser alterar para colocar as novas funcões. Foi preciso adicionar a opção de remover produtos, implementar o cálculo do total e incluir a forma de pagamento.E foi preciso também alterar o menu e o ritmo do sistema para permitir que o cliente usasse as opções novas. Dessa forma o segundo incremento pegou o que já havia sido feito no primeiro, em vez de criar o sistema novamente do zero.
+
+
+Alteração de requisito
+
+A nova regra podia se coloca no Incremento 2, pois nela já existe a função de cálculo do total do carrinho. O sistema poderia verificar quais são os produtos que possuem valor acima de R$ 500 e colocar automaticamente 10% de desconto antes de calcular o valor final. Dessa forma a nova função é adicionada ao sistema que já existe e mantendo o detalhe do modelo Incremental de melhorar o software por meio de novos incrementos.
+
+
+
