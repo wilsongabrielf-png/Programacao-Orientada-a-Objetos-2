@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Exercício 5 TBL/1.0.0": {
+        "runtime": {
+          "Exercício 5 TBL.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Exercício 5 TBL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

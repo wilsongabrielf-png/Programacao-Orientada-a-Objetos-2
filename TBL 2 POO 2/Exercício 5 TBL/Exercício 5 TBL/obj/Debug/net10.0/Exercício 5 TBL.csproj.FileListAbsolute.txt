@@ -1,0 +1,14 @@
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\bin\Debug\net10.0\Exercício 5 TBL.exe
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\bin\Debug\net10.0\Exercício 5 TBL.deps.json
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\bin\Debug\net10.0\Exercício 5 TBL.runtimeconfig.json
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\bin\Debug\net10.0\Exercício 5 TBL.dll
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\bin\Debug\net10.0\Exercício 5 TBL.pdb
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\Exercício 5 TBL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\Exercício 5 TBL.AssemblyInfoInputs.cache
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\Exercício 5 TBL.AssemblyInfo.cs
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\Exercício 5 TBL.csproj.CoreCompileInputs.cache
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\Exercício 5 TBL.dll
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\refint\Exercício 5 TBL.dll
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\Exercício 5 TBL.pdb
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\Exercício 5 TBL.genruntimeconfig.cache
+C:\Users\alunolab\Desktop\tralhas\Exercício 5 TBL\Exercício 5 TBL\obj\Debug\net10.0\ref\Exercício 5 TBL.dll
