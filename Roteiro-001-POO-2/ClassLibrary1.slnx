@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="AppFinanceiro/AppFinanceiro.csproj" />
+  <Project Path="AppGeometria/AppGeometria.csproj" />
+  <Project Path="AppValidacoes/AppValidacoes.csproj" />
+  <Project Path="Biblioteca/Biblioteca.csproj" />
+  <Project Path="BibliotecaFinanceira/BibliotecaFinanceira.csproj" />
+  <Project Path="BibliotecaGeometria/BibliotecaGeometria.csproj" />
+  <Project Path="BibliotecaValidacoes/BibliotecaValidacoes.csproj" />
+  <Project Path="ClassLibrary1/ClassLibrary1.csproj" />
+</Solution>

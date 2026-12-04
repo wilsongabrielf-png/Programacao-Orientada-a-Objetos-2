@@ -1,0 +1,36 @@
+EXERCÍCIO 6
+
+Pergunta: Por que o método internal não aparece no projeto Console?
+
+Resposta:
+
+O método internal não aparece para acesso direto no projeto Console porque esse modificador permite que o método seja acessado somente dentro do mesmo assembly.
+
+Como a DLL BibliotecaFinanceira e o projeto Console são compilados separadamente, o Console não consegue acessar diretamente os métodos internos da biblioteca.
+
+Para permitir esse acesso, podemos utilizar o atributo InternalsVisibleTo, que autoriza um assembly específico a acessar os membros internos de outro assembly.
+
+
+EXERCÍCIO 7
+
+ O que quebrou quando alteramos a assinatura do método?
+
+Resposta:
+
+A alteração da assinatura do método Validar, de string para int, quebrou a compatibilidade entre a DLL e o projeto Console.
+
+O Console continuou enviando um valor do tipo string, enquanto a biblioteca passou a esperar um valor do tipo inteiro. Por isso, ocorreu um erro de compilação.
+
+O que é Breaking Change?
+
+Resposta:
+
+Breaking Change é uma alteração realizada em uma biblioteca ou sistema que quebra a compatibilidade com códigos que dependiam da versão anterior.
+
+Isso pode fazer com que programas que utilizavam a biblioteca deixem de funcionar corretamente, sendo necessário modificar seus códigos para se adaptarem à nova versão.
+
+Como o problema foi corrigido?
+
+Resposta:
+
+O problema foi corrigido restaurando a assinatura original do método, voltando a receber um parâmetro do tipo string. Dessa forma, a compatibilidade com o projeto Console foi restabelecida.
