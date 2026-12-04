@@ -1,0 +1,14 @@
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\bin\Debug\net10.0\ProjetoPokemon.exe
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\bin\Debug\net10.0\ProjetoPokemon.deps.json
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\bin\Debug\net10.0\ProjetoPokemon.runtimeconfig.json
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\bin\Debug\net10.0\ProjetoPokemon.dll
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\bin\Debug\net10.0\ProjetoPokemon.pdb
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\ProjetoPokemon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\ProjetoPokemon.AssemblyInfoInputs.cache
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\ProjetoPokemon.AssemblyInfo.cs
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\ProjetoPokemon.csproj.CoreCompileInputs.cache
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\ProjetoPokemon.dll
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\refint\ProjetoPokemon.dll
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\ProjetoPokemon.pdb
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\ProjetoPokemon.genruntimeconfig.cache
+C:\Users\alunolab\Desktop\tralhas\ProjetoPokemon\ProjetoPokemon\obj\Debug\net10.0\ref\ProjetoPokemon.dll
